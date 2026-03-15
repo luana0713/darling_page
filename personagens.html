@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personagens - Darling in the Franxx</title>
+  <link rel="stylesheet" href="personagens.css">
+</head>
+
+<body>
+  <main>
+
+       <!-- card principal -->
+    <div class="main-img" id="character-detail">
+      <img id="character-img" src="/imgs/hh.png" alt="Imagem do personagem">
+      <h2 id="character-name">Zero Two</h2>
+      <p id="character-description">Piloto de elite do Franx</p>
+    </div>
+
+ <!-- CARROSSEL DE CARD -->
+    <section class="character-cards-section">
+      <div class="character-cards-row">
+        
+         <!--PERSONAGENS -->
+        <!-- Zero Two -->
+        <div class="character-card" onclick="updateCharacter('/imgs/zero.png', 'Zero Two', 'Piloto de elite do Franx')">
+          <img src="/imgs/zerotwo.png" alt="Zero Two" />
+          <div class="character-info">
+            <h3>Zero Two</h3>
+            <p>Piloto de elite</p>
+          </div>
+        </div>
+
+        <!-- Futoshi -->
+        <div class="character-card" onclick="updateCharacter('/imgs/futoshi.png', 'Futoshi', 'Piloto forte e leal')">
+          <img src="/imgs/futoshi.png" alt="Futoshi" />
+          <p>Futoshi</p>
+        </div>
+
+        <!-- Hiro -->
+        <div class="character-card" onclick="updateCharacter('/imgs/hiro.png', 'Hiro', 'Piloto protagonista')">
+          <img src="/imgs/hiro.png" alt="Hiro" />
+          <p>Hiro</p>
+        </div>
+
+        <!-- Goro -->
+        <div class="character-card" onclick="updateCharacter('/imgs/goro.png', 'Goro', 'Piloto confiável')">
+          <img src="/imgs/goro.png" alt="Goro" />
+          <p>Goro</p>
+        </div>
+
+        <!-- Zorome -->
+        <div class="character-card" onclick="updateCharacter('/imgs/zorome.png', 'Zorome', 'Piloto energético')">
+          <img src="/imgs/zorome.png" alt="Zorome" />
+          <p>Zorome</p>
+        </div>
+
+        <!-- Ichigo -->
+        <div class="character-card" onclick="updateCharacter('/imgs/ichigo.png', 'Ichigo', 'Líder do esquadrão')">
+          <img src="/imgs/ichigo.png" alt="Ichigo" />
+          <p>Ichigo</p>
+        </div>
+
+        <!-- Kokoro -->
+        <div class="character-card" onclick="updateCharacter('/imgs/kokoro.png', 'Kokoro', 'Piloto gentil')">
+          <img src="/imgs/kokoro.png" alt="Kokoro" />
+          <p>Kokoro</p>
+        </div>
+
+        <!-- Ikuno -->
+        <div class="character-card" onclick="updateCharacter('/imgs/ikuno.png', 'Ikuno', 'Piloto inteligente')">
+          <img src="/imgs/ikuno.png" alt="Ikuno" />
+          <p>Ikuno</p>
+        </div>
+
+        <!-- Miku -->
+        <div class="character-card" onclick="updateCharacter('/imgs/miku.png', 'Miku', 'Piloto animada')">
+          <img src="/imgs/miku.png" alt="Miku" />
+          <p>Miku</p>
+        </div>
+
+        <!-- Mitsuru -->
+        <div class="character-card" onclick="updateCharacter('/imgs/mitsuru.png', 'Mitsuru', 'Piloto sério')">
+          <img src="/imgs/mitsuru.png" alt="Mitsuru" />
+          <p>Mitsuru</p>
+        </div>
+      </div>
+    </section>
+
+
+
+    <script>
+      // Função única e correta para atualizar o personagem
+      function updateCharacter(imgSrc, name, description) {
+        document.getElementById('character-img').src = imgSrc;
+        document.getElementById('character-name').textContent = name;
+        document.getElementById('character-description').textContent = description;
+      }
+
+    </script>
+</body>
+
+</html>
